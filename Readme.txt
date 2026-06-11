@@ -1,0 +1,2 @@
+Mofasinur Rehman
+This project is an AWS-based object detection system using YOLOv5 to identify objects in images stored in Amazon S3. It integrates EC2 for model deployment and API Gateway for user requests, enabling automated image processing. The system outputs detected objects with confidence scores and stores results back in S3 for analysis.
